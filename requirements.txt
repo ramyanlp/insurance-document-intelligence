@@ -1,0 +1,10 @@
+
+pymupdf
+sentence-transformers
+numpy
+faiss-cpu
+pandas
+scikit-learn
+google-genai
+python-dotenv
+streamlit

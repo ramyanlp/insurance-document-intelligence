@@ -1,0 +1,67 @@
+[
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 1,
+        "chunktext": "SAMPLE DOCUMENT — FICTIONAL POLICY — FOR TRAINING ONLY\nPage 1\nNORTHSTAR GENERAL INSURANCE\nSample Home Property Protection Policy\nPolicy Number: DEMO-HOME-2026-001    Policyholder: Alex Morgan\nPolicy Period: 1 January 2026 to 31 December 2026    Insured Property: 14 Example Street, Sample City\nImportant Notice\nThis is a fictional sample document created solely for learning PDF text extraction, document chunking, semantic\nsearch, and retrieval-augmented generation. Northstar General Insurance and "
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 1,
+        "chunktext": "ment chunking, semantic\nsearch, and retrieval-augmented generation. Northstar General Insurance and all policy details in this file are\ninvented. This document is not an insurance contract and must not be used to make coverage decisions.\n1. Coverage Summary\nSubject to the terms, conditions, limits, and exclusions in this sample policy, the insurer may cover direct physical\nloss of or damage to the insured residential building caused by specified events during the policy period.\nCovered events in"
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 1,
+        "chunktext": " insured residential building caused by specified events during the policy period.\nCovered events include:\n•\nFire and smoke damage to the insured building.\n•\nTheft of permanently installed fixtures following forcible entry, subject to the stated limit.\n•\nAccidental impact damage caused by a vehicle or falling object.\n•\nCertain sudden water leaks from internal plumbing, excluding gradual seepage.\n2. Coverage Limits\nThe maximum amount payable for covered building damage is INR 2,500,000 per policy"
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 1,
+        "chunktext": ". Coverage Limits\nThe maximum amount payable for covered building damage is INR 2,500,000 per policy period. The maximum\namount payable for theft of permanently installed fixtures is INR 100,000 per policy period. A deductible of INR\n5,000 applies to each covered claim unless a different deductible is stated in an endorsement.\n3. Claim Reporting\nThe policyholder should notify the insurer as soon as reasonably possible after discovering an event that may give\nrise to a claim. The policyholder sho"
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 1,
+        "chunktext": "s reasonably possible after discovering an event that may give\nrise to a claim. The policyholder should take reasonable steps to prevent further damage, retain receipts, and\nprovide photographs or other supporting records when available.\n"
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 2,
+        "chunktext": "SAMPLE DOCUMENT — FICTIONAL POLICY — FOR TRAINING ONLY\nPage 2\nPolicy Terms and Conditions\n4. Accidental Damage\nAccidental damage means sudden, unintended physical damage to insured property resulting from an identifiable\nincident. The policy covers accidental impact damage to the insured building, subject to the coverage limit and\ndeductible. The policy does not cover cosmetic marks that do not affect the function or integrity of the property.\n5. Fire and Smoke\nPhysical damage caused directly by"
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 2,
+        "chunktext": "fect the function or integrity of the property.\n5. Fire and Smoke\nPhysical damage caused directly by fire, lightning, or smoke from a fire at or near the insured property is covered,\nsubject to the policy conditions. Damage caused intentionally by the policyholder or a person acting with the\npolicyholder's consent is not covered.\n6. Theft\nLoss of permanently installed fixtures due to theft following forcible and violent entry into the insured building may\nbe covered. The policyholder must provid"
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 2,
+        "chunktext": "ng forcible and violent entry into the insured building may\nbe covered. The policyholder must provide a police report or other reasonable evidence of the incident.\nUnexplained disappearance and theft by a household member are excluded.\n7. Water Damage\nSudden and accidental escape of water from fixed internal plumbing may be covered when it causes direct\nphysical damage to the insured building. Damage resulting from gradual leakage, wear and tear, defective\nmaintenance, or rising groundwater is e"
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 2,
+        "chunktext": "age resulting from gradual leakage, wear and tear, defective\nmaintenance, or rising groundwater is excluded.\n8. Policyholder Responsibilities\nThe policyholder must maintain the property in a reasonable state of repair, provide accurate information when\napplying for cover, and cooperate with reasonable claim enquiries. Failure to meet a policy condition may affect the\nassessment of a claim.\n"
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 3,
+        "chunktext": "SAMPLE DOCUMENT — FICTIONAL POLICY — FOR TRAINING ONLY\nPage 3\nExclusions and Definitions\n9. General Exclusions\nThis sample policy does not cover:\n•\nDamage caused deliberately by the policyholder.\n•\nDamage caused by negligence where the policyholder failed to take reasonable precautions, to the extent\npermitted by applicable law and policy terms.\n•\nFlood damage, including damage caused by overflowing rivers or surface water.\n•\nGradual deterioration, corrosion, mould, or damage caused by lack of m"
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 3,
+        "chunktext": "ng rivers or surface water.\n•\nGradual deterioration, corrosion, mould, or damage caused by lack of maintenance.\n•\nWar, invasion, or nuclear risks.\n10. Important Distinction: Damage and Coverage\nThe appearance of the word “damage” in a policy clause does not by itself mean that the loss is covered. For\nexample, this policy covers certain accidental impact damage but excludes flood damage and some damage\ncaused by negligence. Coverage depends on the complete clause, the event that caused the loss,"
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 3,
+        "chunktext": "amage\ncaused by negligence. Coverage depends on the complete clause, the event that caused the loss, the applicable\nexclusions, and the policy conditions.\n11. Definitions\nInsured property: The residential building identified in the policy schedule.\nDeductible: The amount the policyholder must bear for each covered claim.\nPolicy period: The dates during which the sample policy is stated to apply.\nExclusion: A provision describing a loss, event, or circumstance that is not covered.\n12. Training Qu"
+    },
+    {
+        "document_name": "sample_insurance_policy.pdf",
+        "pageno": 3,
+        "chunktext": "xclusion: A provision describing a loss, event, or circumstance that is not covered.\n12. Training Questions\n1\nWhich events are listed as covered under the sample policy?\n2\nDoes the policy cover flood damage?\n3\nWhat is the maximum building damage limit?\n4\nWhy is it important to read the full clause rather than search only for the word “damage”?\nEnd of sample policy.\n"
+    }
+]
