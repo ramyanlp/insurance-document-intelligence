@@ -251,7 +251,8 @@ def generate_answer(query, retrieved_chunks):
 
     response = client.interactions.create(
         model="gemini-3.5-flash-lite",
-        input=prompt
+        input=prompt,
+        store=False
     )
 
     return response.output_text
